@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/ferhatibryamov/Documents/c/List/output/double_linked_list'
+relocations:     []
+...
