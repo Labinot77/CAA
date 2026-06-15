@@ -23,14 +23,15 @@ struct elem {
 
 // PUSH LEFT (add element at the front)
 void push_l(int n) {
-    elem* p = new elem;   // allocate memory for new node
-    p->key = n;           // set node value
-    p->next = leftt;      // new node points to current front
+    elem *p = new elem;
+    p->key = n;
+    p->next = NULL;
 
-    leftt = p;            // update front to new node
-
-    if (rightt == NULL) { // if deque was empty
-        rightt = p;       // back also points to this node
+    if (leftt) {
+        p->next = leftt;
+        leftt = p;
+    } else {
+        leftt = rightt = p;
     }
 }
 
